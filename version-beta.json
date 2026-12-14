@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "canal": "stable",
+  "date": "2026-12-14T11:26:27Z",
+  "nouveautes": "Driver r 1.0 : première version stable.\n\n- Analyse du matériel et liste des pilotes à traiter (en erreur ou à mettre à jour), avec l'option d'afficher tous les périphériques.\n- Recherche des mises à jour auprès des constructeurs (ASUS, Lenovo, Dell, HP, NVIDIA, Intel), du catalogue Microsoft Update et de Windows Update.\n- Installation sûre : sauvegarde, point de restauration, ordre fixe, confirmation du son et de l'affichage, retour automatique en cas de problème.\n- Choix « Stabilité d'abord » : les versions très récentes sont proposées et marquées non recommandées, avec la raison.\n- Analyse et nettoyage de Windows, dépannage du son, du réseau, de l'affichage et de l'impression, analyse des plantages.\n- Sauvegardes, versions précédentes, mode hors ligne, planification et mises à jour automatiques par catégorie.\n- Thème clair, sombre ou selon Windows ; français et anglais.\n- Entièrement utilisable au clavier et avec NVDA : boutons nommés et décrits, raccourcis Ctrl+1 à Ctrl+9, flèches sur la liste des onglets, Échap pour revenir aux onglets.\n\nCorrections depuis les versions bêta :\n- Installation des pilotes : si Windows ne peut pas créer le point de restauration (service « Cliché instantané des volumes » ou protection du système désactivés), Driver r l'explique clairement, propose de réactiver ce qu'il faut puis de réessayer, ou d'installer quand même après confirmation. Chaque pilote actuel reste toujours sauvegardé avant d'être remplacé.\n- Mise à jour de Driver r : si l'annonce des nouvelles versions ne peut pas être lue, Driver r le dit au lieu d'annoncer qu'il est à jour.\n- Les testeurs passent automatiquement au canal stable, sauf s'ils ont choisi eux-mêmes de recevoir les versions bêta.\n- Reconnaissance du matériel améliorée d'après les rapports des testeurs (12 fabricants ajoutés, anciens Dell, anciennes cartes NVIDIA).\n- Charge de la batterie : une valeur incohérente signalée par une batterie usée n'est plus affichée (par exemple 242 %).\n- Le rapport de diagnostic complet est anonyme : nom de l'ordinateur, nom d'utilisateur, dossiers personnels et noms donnés aux appareils sont masqués.",
+  "nouveautesAnglais": null,
+  "signe": false,
+  "installateurs": [
+    {
+      "architecture": "X64",
+      "adresse": "https://github.com/renbroly-design/driver-r-diffusion/releases/download/v1.0.0/DriverR-1.0.0-x64.exe",
+      "sha256": "7B01ABFBDC059A6C085B105B83D4552DA29D5BA95292D69C8D72CAA0E55E9E71",
+      "taille": 53697252
+    },
+    {
+      "architecture": "Arm64",
+      "adresse": "https://github.com/renbroly-design/driver-r-diffusion/releases/download/v1.0.0/DriverR-1.0.0-arm64.exe",
+      "sha256": "DB848B1C0263251D02EABA1BFB3A8115AF3BDEF13AE9A2AAFCCAA6811A1BC3AB",
+      "taille": 47366991
+    }
+  ]
+}
